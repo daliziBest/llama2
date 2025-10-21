@@ -23,6 +23,7 @@ def main(
         max_batch_size=max_batch_size,
     )
     # 提示词
+    # List[str]
     prompts = [
         # For these prompts, the expected answer is the natural continuation of the prompt
         "I believe the meaning of life is",
@@ -52,6 +53,7 @@ def main(
         print(f"> {result['generation']}")
         print("\n==================================\n")
 
-
+# fire 是 Google 开发的一个 Python 库（python-fire）
+# 用于自动将函数、类等转换为命令行接口（CLI），无需手动解析命令行参数。
 if __name__ == "__main__":
     fire.Fire(main)

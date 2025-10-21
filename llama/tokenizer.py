@@ -11,6 +11,7 @@ logger = getLogger()
 
 
 class Tokenizer:
+    # 接受一个模型路径参数，用于加载预训练的SentencePiece模型
     def __init__(self, model_path: str):
         # reload tokenizer
         assert os.path.isfile(model_path), model_path

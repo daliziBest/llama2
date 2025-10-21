@@ -23,7 +23,8 @@ def main(
         max_seq_len=max_seq_len,
         max_batch_size=max_batch_size,
     )
-
+    
+    # List[Dialog]
     dialogs = [
         [{"role": "user", "content": "what is the recipe of mayonnaise?"}],
         [
@@ -78,6 +79,7 @@ If a question does not make any sense, or is not factually coherent, explain why
         )
         print("\n==================================\n")
 
-
+# fire 是 Google 开发的一个 Python 库（python-fire）
+# 用于自动将函数、类等转换为命令行接口（CLI），无需手动解析命令行参数
 if __name__ == "__main__":
     fire.Fire(main)
